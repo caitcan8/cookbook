@@ -60,10 +60,11 @@ https://github.com/user-attachments/assets/48f2771c-21f4-4d12-8af4-0f901e2456c5
 *Demo: browsing recipe categories and opening a recipe card.*
 
 Every recipe card is fully keyboard-navigable, so you can tab through and open a recipe without ever touching a mouse.
+The website is also fully responsive and works on desktop, tablet, and mobile devices. 
 
 https://github.com/user-attachments/assets/a5bd7c0e-6c02-4ca8-9dae-5e54f787a8f9
 
-*Demo: tabbing to a recipe card and opening it using only the keyboard.*
+*Demo: Changing the screen size to demonstrate responsiveness.*
 
 ## Architecture
 
