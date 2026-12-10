@@ -54,13 +54,17 @@ Or skip all of that and just visit the [live site](https://caitcan8.github.io/co
 Browse recipes by category from the navigation bar, then click into any recipe card to view full ingredients and instructions.
 
 <p align="center">
-  <img src="gif1.gif" alt="Browsing recipe categories on Caitlin's Cookbook" width="700">
+  <video src="gif1.mov" width="700" controls muted loop playsinline>
+    Your browser doesn't support embedded videos. <a href="gif1.mov">Download the demo of browsing recipe categories</a>.
+  </video>
 </p>
 
 Every recipe card is fully keyboard-navigable, so you can tab through and open a recipe without ever touching a mouse.
 
 <p align="center">
-  <img src="gif2.gif" alt="Opening a recipe using keyboard navigation" width="700">
+  <video src="gif2.mov" width="700" controls muted loop playsinline>
+    Your browser doesn't support embedded videos. <a href="gif2.mov">Download the demo of opening a recipe with keyboard navigation</a>.
+  </video>
 </p>
 
 ## Architecture
@@ -69,23 +73,3 @@ The site follows a simple static-site structure: `index.html` pulls in the style
 
 <p align="center">
   <img src="architecture.png" alt="Architecture diagram of Caitlin's Cookbook" width="600">
-</p>
-
-## Demo
-
-Check out the site for yourself here: **[caitcan8.github.io/cookbook](https://caitcan8.github.io/cookbook/)**
-
-## FAQ
-
-**Where did these recipes come from?**
-They're all recipes I've gathered, tested, and perfected myself over the years. Each one is meant to be easy, beginner-friendly, and delicious.
-
-**Who drew the illustrations?**
-I did! Every illustration on the site is hand-drawn.
-
-**How do I know this site is accessible?**
-The site has been tested with WAVE and Axe, along with several other CSS checkers and color-contrast validators. I've also personally tested it across device sizes to confirm it's responsive, screen-reader friendly, and fully navigable without a mouse.
-
-## Acknowledgements
-
-Caitlin Cantrell, 2026
