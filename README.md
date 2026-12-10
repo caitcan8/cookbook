@@ -73,3 +73,19 @@ The site follows a simple static-site structure: `index.html` pulls in the style
 
 <p align="center">
   <img src="architecture.png" alt="Architecture diagram of Caitlin's Cookbook" width="600">
+</p>
+
+## Demo
+
+Check out the site for yourself here: **[caitcan8.github.io/cookbook](https://caitcan8.github.io/cookbook/)**
+
+## FAQ
+
+**Where did these recipes come from?**
+They're all recipes I've gathered, tested, and perfected myself over the years. Each one is meant to be easy, beginner-friendly, and delicious.
+
+**Who drew the illustrations?**
+I did! Every illustration on the site is hand-drawn.
+
+**How do I know this site is accessible?**
+The site has been tested with WAVE and Axe, along with several other CSS checkers and color-contrast validators. I've also personally tested it across device sizes to confirm it's responsive, screen-reader friendly, and fully navigable without a mouse.
