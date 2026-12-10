@@ -83,8 +83,5 @@ Check out the site for yourself here: **[caitcan8.github.io/cookbook](https://ca
 **Where did these recipes come from?**
 They're all recipes I've gathered, tested, and perfected myself over the years. Each one is meant to be easy, beginner-friendly, and delicious.
 
-**Who drew the illustrations?**
-I did! Every illustration on the site is hand-drawn.
-
 **How do I know this site is accessible?**
 The site has been tested with WAVE and Axe, along with several other CSS checkers and color-contrast validators. I've also personally tested it across device sizes to confirm it's responsive, screen-reader friendly, and fully navigable without a mouse.
