@@ -53,13 +53,15 @@ Or skip all of that and just visit the [live site](https://caitcan8.github.io/co
 
 Browse recipes by category from the navigation bar, then click into any recipe card to view full ingredients and instructions.
 
-https://github.com/user-attachments/assets/PASTE-YOUR-FIRST-VIDEO-ID-HERE
+https://github.com/user-attachments/assets/48f2771c-21f4-4d12-8af4-0f901e2456c5
+
+
 
 *Demo: browsing recipe categories and opening a recipe card.*
 
 Every recipe card is fully keyboard-navigable, so you can tab through and open a recipe without ever touching a mouse.
 
-https://github.com/user-attachments/assets/PASTE-YOUR-SECOND-VIDEO-ID-HERE
+https://github.com/user-attachments/assets/a5bd7c0e-6c02-4ca8-9dae-5e54f787a8f9
 
 *Demo: tabbing to a recipe card and opening it using only the keyboard.*
 
