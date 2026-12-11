@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/a5bd7c0e-6c02-4ca8-9dae-5e54f787a8f9
 The site follows a simple static-site structure: `index.html` pulls in the stylesheet, script, and assets, and the script handles rendering recipe data to the DOM while preserving accessibility.
 
 <p align="center">
-  <img src="architecture.png" alt="Architecture diagram of Caitlin's Cookbook" width="600">
+  <img src="mermaid-diagram.png" alt="Architecture diagram of Caitlin's Cookbook" width="600">
 </p>
 
 ## JavaScript
