@@ -74,6 +74,14 @@ The site follows a simple static-site structure: `index.html` pulls in the style
   <img src="architecture.png" alt="Architecture diagram of Caitlin's Cookbook" width="600">
 </p>
 
+## JavaScript
+
+The site uses JavaScript for several interactive features:
+
+- **Recipe card stacks:** `cardswitch.js` listens for cards receiving keyboard focus. If a visitor focuses on a card behind the front card, the script rearranges the recipe content to bring that card to the front. It also manages keyboard focus as visitors move through the cards.
+- **Back-to-top button:** `top.js` shows the button after the visitor scrolls down and hides it near the top of the page. Clicking it scrolls back to the top, using smooth scrolling unless the visitor’s system prefers reduced motion.
+- **Automatic copyright year:** `cardswitch.js` gets the current year from the browser and inserts it into the footer.
+  
 ## Demo
 
 Check out the site for yourself here: **[caitcan8.github.io/cookbook](https://caitcan8.github.io/cookbook/)**
